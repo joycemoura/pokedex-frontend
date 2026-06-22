@@ -30,7 +30,7 @@ cd pokedex-frontend
 npm install
 ```
 
-## ▶️ Executando o projeto
+##  Executando o projeto
 
 Inicie a aplicação com:
 
@@ -44,7 +44,7 @@ A aplicação estará disponível em:
 http://localhost:3000
 ```
 
-## 🔗 Backend
+##  Backend
 
 Este frontend consome a API disponível em:
 
@@ -54,7 +54,7 @@ https://github.com/SEU-USUARIO/pokedex-backend
 
 Certifique-se de que o backend esteja em execução antes de utilizar todas as funcionalidades da aplicação.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * React
 * React Router
